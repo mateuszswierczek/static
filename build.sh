@@ -1,2 +1,2 @@
-python3 src/main.py "/boot/"
+python3 src/main.py "/static/"
 
